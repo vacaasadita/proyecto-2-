@@ -1,0 +1,129 @@
+.header {
+  background-image: url(../img/fondo.webp);
+  background-position: center top;
+  background-size: cover;
+  color: #fff;
+  position: relative;
+  min-height: 85vh;
+}
+
+.menu__principal {
+  display: flex;
+  max-width: 1100px;
+  width: 100%;
+  justify-content: space-between;
+  z-index: 39;
+  position: fixed;
+  top: 0;
+  padding: 1rem;
+  background-color: var(--primary-color);
+  height: 50px;
+  box-sizing: border-box;
+}
+
+.links, .social {
+  display: flex;
+  align-items: center;
+}
+
+.social ul li {
+  display: inline-block;
+}
+
+.links li {
+  margin: 0 15px;
+}
+
+.logo {
+  font-family: "rizos";
+  color: var(--secundary-color-dark);
+  letter-spacing: 4px;
+}
+
+.social i {
+  color: #fff;
+  border-radius: 50%;
+  padding: 5px;
+  box-sizing: content-box;
+  transition: all .2s ease;
+}
+
+.social i:hover {
+  background-color: #ccc5;
+}
+
+.links a {
+  color: #fff;
+}
+
+.links a:hover {
+  text-decoration: underline;
+  text-decoration-color: #fff;
+}
+
+.header__contenido {
+  padding-top: 100px;
+  text-align: center;
+  z-index: 29;
+  position: relative;
+}
+
+.header__contenido > * {
+  margin-bottom: 20px;
+}
+
+.onda {
+  position: absolute;
+  bottom: 0;
+  z-index: 19;
+}
+
+.header__filtro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(45deg,  var(--secundary-color),var(--primary-color-dark),var(--secundary-color));
+  z-index: 9;
+  opacity: 0.5;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.header__contenido h1 {
+  font-family: "Baloo2-Bold";
+  color: var(--secundary-color-dark);
+  line-height: 30px;
+}
+
+.header__contenido h4 {
+  font-family: "Quicksand_Book";
+  color: #fff;
+}
+
+.descubre__mas {
+  background-color: var(--secundary-color);
+  border: 0;
+  border-radius: 20px;
+  cursor: url(../img/cursor_pointer.webp),pointer;
+  color: #fff;
+  display: inline-block;
+  padding: 5px 10px;
+  margin: auto 1px;
+}
+
+.descubre-mas:hover {
+  background-color: var(--primary-color);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@media screen and (max-width:750px) {
+  .menu__principal {
+    display: none;
+  }
+}

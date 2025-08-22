@@ -1,0 +1,81 @@
+.conocenos {
+  text-align: center;
+}
+
+.conocenos h2 {
+  margin: 20px;
+  scroll-margin-top: 60px;
+}
+
+.caracteristicas {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta {
+  width: 90%;
+  max-width: 300px;
+  background-color: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(134, 134, 134, 0.2);
+  padding:10px 20px;
+}
+
+.tarjeta img {
+  max-width: 100%;
+  width: 30px;
+  margin-bottom: 10px;
+}
+
+.tarjeta h3 {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.tarjeta p {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+}
+
+.video__explicacion {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.video__explicacion iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 0 10px var(--primary-color);
+}
+
+.tarjeta__link {
+  color: #fff;
+  background-color: var(--secundary-color);
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin: 10px 0;
+  transition: .1s all ease ;
+  letter-spacing: 1px;
+  font-family: sans-serif;
+}
+
+.tarjeta__link:hover {
+  background-color: var(--primary-color);
+}
